@@ -38,3 +38,6 @@
 <img width="640" height="640" alt="изображение" src="https://github.com/user-attachments/assets/3261d3dd-83f6-42d3-bbfc-9bd0ed2bcf6a" />
 
 https://www.youtube.com/watch?v=dQw4w9WgXcQ
+| Слева | По центру | Справа |
+| :--- | :---: | ---: |
+| Текст | Текст | Текст |
